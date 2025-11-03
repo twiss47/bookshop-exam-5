@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+<h2>Contact with Us</h2>
+<form method="post">
+    {% csrf_token %}
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Your Email :</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>message:</label><br>
+    <textarea name="message" rows="5" required></textarea><br><br>
+
+    <button type="submit">Send</button>
+</form>
+
+<p>📧 Email: azamchikeshmurodov@gmail.com</p>
+<p>📞 Telephone: +998 50 108 12 03</p>
+<p>📍 Address: Tashkent</p>
+<p>📣 telegram: @twis_bro</p>
+<p>📣 instagram: @Azamch1k_bro</p>
+{% endblock %}
